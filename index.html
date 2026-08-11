@@ -126,6 +126,17 @@
   .live-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--green);border:1px solid rgba(63,122,82,.35);
     background:rgba(63,122,82,.07);padding:3px 8px;border-radius:99px;letter-spacing:.5px;}
 
+  .exp-list{display:flex;flex-direction:column;}
+  .exp-row{padding:32px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:220px 1fr;gap:28px;}
+  .exp-list .exp-row:last-child{border-bottom:1px solid var(--line);}
+  @media (max-width:780px){.exp-row{grid-template-columns:1fr;gap:10px;}}
+  .exp-meta .role{font-family:'Newsreader',serif;font-weight:500;font-size:19px;margin-bottom:4px;}
+  .exp-meta .org{font-size:13.5px;color:var(--ink-soft);margin-bottom:6px;}
+  .exp-meta .dates{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.5px;}
+  .exp-body ul{color:var(--ink-soft);font-size:14.5px;line-height:1.75;padding-left:18px;}
+  .exp-body ul li{margin-bottom:6px;}
+  .exp-body ul li::marker{color:var(--clay);}
+
   .stack-wrap{display:flex;flex-wrap:wrap;gap:10px;}
   .stack-chip{font-family:'IBM Plex Mono',monospace;font-size:13px;border:1px solid var(--line);padding:9px 16px;
     border-radius:2px;background:var(--paper-2);transition:all .2s;}
@@ -154,6 +165,7 @@
     <div class="brand">Riyos Sapkota</div>
     <div class="navlinks">
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#work">Work</a>
       <a href="#stack">Stack</a>
       <a href="#contact">Contact</a>
@@ -228,6 +240,78 @@
         <div class="side-item">
           <div class="k">Languages</div>
           <div class="v">English, Nepali, Hindi</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Experience</div>
+      <h2 class="section-title">Where I've <span class="it">put the work in</span></h2>
+    </div>
+
+    <div class="exp-list">
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <div class="role">Marketing Data Analyst</div>
+          <div class="org">Nucleus Edge Technologies, Dubai</div>
+          <div class="dates">Sep 2025 &mdash; Present</div>
+        </div>
+        <div class="exp-body">
+          <ul>
+            <li>Analyze marketing campaign performance across channels using Advanced Excel, tracking KPIs and flagging anomalies for optimization</li>
+            <li>Build and maintain Power BI dashboards for real-time visibility into campaign performance and ROI</li>
+            <li>Use AI tools to automate data summarization and report drafting, cutting manual reporting time</li>
+            <li>Run regular validation and reconciliation checks to keep datasets accurate before stakeholder delivery</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <div class="role">Marketing Associate</div>
+          <div class="org">TWB Creatives Pvt Ltd, Kathmandu</div>
+          <div class="dates">Feb 2025 &mdash; Jun 2025</div>
+        </div>
+        <div class="exp-body">
+          <ul>
+            <li>Analyzed multi-platform campaign data (social, paid ads, email), driving a 25% increase in engagement through data-informed optimization</li>
+            <li>Monitored CTR, reach, CPL, CPA, and conversion rates to guide targeting and budget allocation</li>
+            <li>Built and maintained WordPress/Elementor sites with performance tracking integrations</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <div class="role">IT and Data Operations Engineer</div>
+          <div class="org">Mercantile Office Systems, Kathmandu</div>
+          <div class="dates">Nov 2023 &mdash; Jan 2025</div>
+        </div>
+        <div class="exp-body">
+          <ul>
+            <li>Maintained 95% SLA compliance by tracking and reporting IT incident metrics across hardware, software, and network infrastructure</li>
+            <li>Analyzed system performance data to proactively flag failure patterns and reduce downtime</li>
+            <li>Managed structured operational databases and maintenance documentation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <div class="role">Computer Operator and Data Administrator</div>
+          <div class="org">Om Gyan Mandir Secondary School, Nepal</div>
+          <div class="dates">Apr 2022 &mdash; Nov 2023</div>
+        </div>
+        <div class="exp-body">
+          <ul>
+            <li>Designed and managed academic data systems, maintaining student performance and attendance records with full accuracy</li>
+            <li>Produced analytical reports translating raw educational data into insights for school leadership</li>
+            <li>Supported digital curriculum implementation, collecting and validating learner data across platforms</li>
+          </ul>
         </div>
       </div>
     </div>
