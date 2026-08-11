@@ -80,9 +80,15 @@
   .btn-line:hover{border-color:var(--clay);color:var(--clay);}
 
   .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:80px;padding-top:4px;border-top:1px solid var(--line);}
-  @media (max-width:780px){.facts{grid-template-columns:repeat(2,1fr);margin-top:56px;}}
-  .fact{padding:26px 24px 4px 0;border-right:1px solid var(--line);}
+  .fact{padding:26px 28px 20px 0;border-right:1px solid var(--line);}
   .fact:last-child{border-right:none;}
+  @media (max-width:780px){
+    .facts{grid-template-columns:repeat(2,1fr);margin-top:56px;row-gap:8px;}
+    .fact{padding:22px 20px 20px 0;border-right:none;}
+    .fact:nth-child(odd){border-right:1px solid var(--line);}
+    .fact:nth-child(-n+2){border-top:none;}
+    .fact:nth-child(n+3){border-top:1px solid var(--line);}
+  }
   .fact .k{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;}
   .fact .v{font-size:15px;}
 
@@ -211,7 +217,7 @@
     <div class="facts reveal">
       <div class="fact"><div class="k">Based</div><div class="v">Dubai, UAE</div></div>
       <div class="fact"><div class="k">From</div><div class="v">Nepal</div></div>
-      <div class="fact"><div class="k">Core stack</div><div class="v">Python, SQL, PostgreSQL</div></div>
+      <div class="fact"><div class="k">Core stack</div><div class="v">Python, SQL, Power BI</div></div>
       <div class="fact"><div class="k">Studying</div><div class="v">MBA, Data Analytics &amp; AI</div></div>
     </div>
   </div>
