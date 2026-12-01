@@ -3,8 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Riyos Sapkota, Data Analyst</title>
+<title>Riyos Sapkota | Data Analyst Portfolio</title>
+<meta name="description" content="Riyos Sapkota is a Data Analyst based in Dubai, working with Python, SQL, Power BI and dbt. Portfolio of data projects, experience and CV.">
+<link rel="canonical" href="https://riyossapkota.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Riyos Sapkota | Data Analyst Portfolio">
+<meta property="og:description" content="Data Analyst in Dubai. Marketing analytics, data pipelines and dashboards, with projects in Python, SQL, Power BI and dbt.">
+<meta property="og:url" content="https://riyossapkota.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Riyos Sapkota | Data Analyst Portfolio">
+<meta name="twitter:description" content="Data Analyst in Dubai. Marketing analytics, data pipelines and dashboards.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232c3654'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='36' text-anchor='middle' fill='%23fbfaf7'%3ER%3C/text%3E%3C/svg%3E">
+<noscript><style>.reveal{opacity:1;transform:none;}</style></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -12,7 +24,7 @@
     --paper-2:#f3f1ea;
     --ink:#161514;
     --ink-soft:#4a4844;
-    --ink-faint:#8c887f;
+    --ink-faint:#6b675f;
     --line:#dcd8cd;
     --indigo:#2c3654;
     --indigo-soft:#5a6690;
@@ -35,7 +47,12 @@
   .navlinks a:hover{color:var(--indigo);}
   .navcta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--indigo-soft);display:flex;align-items:center;gap:7px;}
   .dot{width:6px;height:6px;border-radius:50%;background:var(--green);}
-  @media (max-width:780px){.navlinks{display:none;}}
+  @media (max-width:780px){
+    nav .wrap{gap:16px;}
+    .navcta{display:none;}
+    .navlinks{gap:18px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;}
+    .navlinks::-webkit-scrollbar{display:none;}
+  }
 
   header.hero{padding:88px 0 96px;border-bottom:1px solid var(--line);}
   .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;}
@@ -100,6 +117,11 @@
 
   .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease;}
   .reveal.in{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .reveal{opacity:1;transform:none;transition:none;}
+    .float-badge,.type-cursor{animation:none;}
+  }
 
   .about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;}
   @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:32px;}}
@@ -156,7 +178,8 @@
   .contact-list{display:flex;flex-direction:column;}
   .contact-list a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-top:1px solid var(--line);
     font-family:'IBM Plex Mono',monospace;font-size:14px;transition:color .2s;}
-  .contact-list a:last-child{border-bottom:1px solid var(--line);}
+  .contact-list > :last-child{border-bottom:1px solid var(--line);}
+  .contact-list .static{padding:16px 0;border-top:1px solid var(--line);font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--ink-soft);}
   .contact-list a:hover{color:var(--indigo);}
   .contact-list .arrow{color:var(--ink-faint);}
 
@@ -190,7 +213,7 @@
     <p class="lede">Working on marketing analytics and data infrastructure at a Dubai-based media company, finishing an MBA in Data Analytics &amp; AI, and building real data systems on the side, not tutorials.</p>
     <div class="btnrow">
       <a href="#work" class="btn btn-primary">See the work</a>
-      <a href="Riyos_Sapkota_CV.pdf" class="btn btn-line" target="_blank">Download CV ↓</a>
+      <a href="Riyos_Sapkota_CV.pdf" class="btn btn-line" target="_blank" rel="noopener">Download CV ↓</a>
       <a href="mailto:riyos.works@gmail.com" class="btn btn-line">Email me →</a>
     </div>
     </div>
@@ -235,10 +258,6 @@
         <p>Outside of work I'm constantly learning in whatever direction the problem takes me: AML/compliance certification, personal finance and investing, and machine learning and AI, applied through real projects rather than isolated courses.</p>
       </div>
       <div class="side-list">
-        <div class="side-item">
-          <div class="k">Availability</div>
-          <div class="avail-badge"><span class="dot"></span>Open to opportunities</div>
-        </div>
         <div class="side-item">
           <div class="k">Education</div>
           <div class="v">BSc Computer Science, now completing an MBA in Data Analytics &amp; AI</div>
@@ -343,8 +362,8 @@
           <span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Groq API</span><span class="tag">Plotly</span><span class="tag">Pandas</span>
         </div>
         <div class="proj-links">
-          <a href="https://data-storyteller-dsktxpi6asuaqoff3glvuw.streamlit.app/" target="_blank">Try it ↗</a>
-          <a href="https://github.com/RiyosSapkota/data-storyteller" target="_blank">GitHub ↗</a>
+          <a href="https://data-storyteller-dsktxpi6asuaqoff3glvuw.streamlit.app/" target="_blank" rel="noopener">Try it ↗</a>
+          <a href="https://github.com/RiyosSapkota/data-storyteller" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
 
@@ -357,7 +376,7 @@
           <span class="tag">n8n</span><span class="tag">Automation</span><span class="tag">AI</span><span class="tag">PostgreSQL</span><span class="tag">Google Sheets</span>
         </div>
         <div class="proj-links">
-          <a href="https://github.com/RiyosSapkota" target="_blank">GitHub ↗</a>
+          <a href="https://github.com/RiyosSapkota" target="_blank" rel="noopener">GitHub profile ↗</a>
         </div>
       </div>
 
@@ -370,7 +389,7 @@
           <span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">Power BI</span><span class="tag">Pandas</span><span class="tag">Seaborn</span>
         </div>
         <div class="proj-links">
-          <a href="https://github.com/RiyosSapkota" target="_blank">GitHub ↗</a>
+          <a href="https://github.com/RiyosSapkota" target="_blank" rel="noopener">GitHub profile ↗</a>
         </div>
       </div>
 
@@ -383,7 +402,7 @@
           <span class="tag">PostgreSQL</span><span class="tag">Window Fns</span><span class="tag">CTEs</span><span class="tag">pgAdmin4</span>
         </div>
         <div class="proj-links">
-          <a href="https://github.com/RiyosSapkota" target="_blank">GitHub ↗</a>
+          <a href="https://github.com/RiyosSapkota" target="_blank" rel="noopener">GitHub profile ↗</a>
         </div>
       </div>
 
@@ -396,7 +415,7 @@
           <span class="tag">PostgreSQL</span><span class="tag">LAG()</span><span class="tag">RANK()</span><span class="tag">Northwind DB</span>
         </div>
         <div class="proj-links">
-          <a href="https://github.com/RiyosSapkota" target="_blank">GitHub ↗</a>
+          <a href="https://github.com/RiyosSapkota" target="_blank" rel="noopener">GitHub profile ↗</a>
         </div>
       </div>
 
@@ -409,7 +428,7 @@
           <span class="tag">dbt</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Medallion Arch.</span>
         </div>
         <div class="proj-links">
-          <a href="https://github.com/RiyosSapkota/elt-pipeline" target="_blank">GitHub ↗</a>
+          <a href="https://github.com/RiyosSapkota/elt-pipeline" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
 
@@ -452,9 +471,9 @@
     <div class="reveal">
       <div class="contact-list">
         <a href="mailto:riyos.works@gmail.com">Email <span class="arrow">↗</span></a>
-        <a href="https://linkedin.com/in/riyos-sapkota-9b7975223" target="_blank">LinkedIn <span class="arrow">↗</span></a>
-        <a href="https://github.com/RiyosSapkota" target="_blank">GitHub <span class="arrow">↗</span></a>
-        <a href="#">Dubai, UAE <span class="arrow">↗</span></a>
+        <a href="https://linkedin.com/in/riyos-sapkota-9b7975223" target="_blank" rel="noopener">LinkedIn <span class="arrow">↗</span></a>
+        <a href="https://github.com/RiyosSapkota" target="_blank" rel="noopener">GitHub <span class="arrow">↗</span></a>
+        <div class="static">Dubai, UAE</div>
       </div>
     </div>
   </div>
@@ -468,7 +487,7 @@
 </footer>
 
 <script>
-  const words = ["Data Analyst", "MBA Candidate", "Dubai-based"];
+  const words = ["Data Analyst", "MBA Candidate", "AML Analyst in progress"];
   const typeEl = document.getElementById('typeText');
   let wi = 0, ci = 0, deleting = false;
 
